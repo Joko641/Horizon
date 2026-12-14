@@ -2,10 +2,11 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Horizon" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="theme-color" content="#070c18" />
   <title>Horizon</title>
   <link
@@ -22,7 +23,7 @@
   <link
     id="horizonManifest"
     rel="manifest"
-    href="data:application/manifest+json,%7B%22name%22%3A%22Horizon%22%2C%22short_name%22%3A%22Horizon%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23070c18%22%2C%22theme_color%22%3A%22%23070c18%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%25200%2520340%2520340%27%253E%253Cdefs%253E%253ClinearGradient%2520id%3D%27bg%27%2520x1%3D%270%27%2520y1%3D%270%27%2520x2%3D%271%27%2520y2%3D%271%27%253E%253Cstop%2520offset%3D%270%25%27%2520stop-color%3D%27%2319377e%27%2F%253E%253Cstop%2520offset%3D%2755%25%27%2520stop-color%3D%27%23080f38%27%2F%253E%253Cstop%2520offset%3D%27100%25%27%2520stop-color%3D%27%23020722%27%2F%253E%253C%2FlinearGradient%253E%253ClinearGradient%2520id%3D%27sun%27%2520x1%3D%270%27%2520y1%3D%270%27%2520x2%3D%270%27%2520y2%3D%271%27%253E%253Cstop%2520offset%3D%270%25%27%2520stop-color%3D%27%23fff5c9%27%2F%253E%253Cstop%2520offset%3D%27100%25%27%2520stop-color%3D%27%23ffb6a0%27%2F%253E%253C%2FlinearGradient%253E%253CclipPath%2520id%3D%27card%27%253E%253Crect%2520x%3D%272%27%2520y%3D%272%27%2520width%3D%27336%27%2520height%3D%27336%27%2520rx%3D%2775%27%2F%253E%253C%2FclipPath%253E%253C%2Fdefs%253E%253Cg%2520clip-path%3D%27url(%2523card)%27%253E%253Crect%2520width%3D%27340%27%2520height%3D%27340%27%2520fill%3D%27url(%2523bg)%27%2F%253E%253Ccircle%2520cx%3D%27170%27%2520cy%3D%27145.5%27%2520r%3D%27117.5%27%2520fill%3D%27none%27%2520stroke%3D%27%2523638cff%27%2520stroke-width%3D%277%27%2F%253E%253Crect%2520x%3D%27166.5%27%2520y%3D%2741%27%2520width%3D%277%27%2520height%3D%2724%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Crect%2520x%3D%2765.5%27%2520y%3D%27142%27%2520width%3D%2724%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Crect%2520x%3D%27250.5%27%2520y%3D%27142%27%2520width%3D%2724%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Cg%2520transform%3D%27translate(170%2520145.5)%27%253E%253Crect%2520x%3D%270%27%2520y%3D%27-3.5%27%2520width%3D%2783%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2520transform%3D%27rotate(210)%27%2F%253E%253Crect%2520x%3D%270%27%2520y%3D%27-3.5%27%2520width%3D%27100%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2520transform%3D%27rotate(320)%27%2F%253E%253Ccircle%2520cx%3D%270%27%2520cy%3D%270%27%2520r%3D%278.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253C%2Fg%253E%253Ccircle%2520cx%3D%27170%27%2520cy%3D%27255%27%2520r%3D%2750%27%2520fill%3D%27url(%2523sun)%27%2F%253E%253Cellipse%2520cx%3D%27170%27%2520cy%3D%27292%27%2520rx%3D%27204%27%2520ry%3D%2745%27%2520fill%3D%27%2523080f38%27%2520stroke%3D%27%2523a3c4ff%27%2520stroke-width%3D%273%27%2F%253E%253Crect%2520x%3D%27-34%27%2520y%3D%27292%27%2520width%3D%27408%27%2520height%3D%2760%27%2520fill%3D%27%2523080f38%27%2F%253E%253Ctext%2520x%3D%27170%27%2520y%3D%27303%27%2520text-anchor%3D%27middle%27%2520fill%3D%27%2523ffffff%27%2520font-family%3D%27Arial%2C%20sans-serif%27%2520font-size%3D%2739%27%2520font-weight%3D%27300%27%2520letter-spacing%3D%273%27%253EHorizon%253C%2Ftext%253E%253Crect%2520x%3D%2790%27%2520y%3D%27319%27%2520width%3D%27160%27%2520height%3D%272%27%2520fill%3D%27%25236785ff%27%2F%253E%253C%2Fg%253E%253Crect%2520x%3D%272%27%2520y%3D%272%27%2520width%3D%27336%27%2520height%3D%27336%27%2520rx%3D%2775%27%2520fill%3D%27none%27%2520stroke%3D%27%2523426bff%27%2520stroke-width%3D%274%27%2F%253E%253C%2Fsvg%3E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D"
+    href="data:application/manifest+json,%7B%22name%22%3A%22Horizon%22%2C%22short_name%22%3A%22Horizon%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23070c18%22%2C%22theme_color%22%3A%22%23070c18%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%253Csvg%2520xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%2520viewBox%3D%270%25200%2520340%2520340%27%253E%253Cdefs%253E%253ClinearGradient%2520id%3D%27bg%27%2520x1%3D%270%27%2520y1%3D%270%27%2520x2%3D%271%27%2520y2%3D%271%27%253E%253Cstop%2520offset%3D%270%25%27%2520stop-color%3D%27%2319377e%27%2F%253E%253Cstop%2520offset%3D%2755%25%27%2520stop-color%3D%27%23080f38%27%2F%253E%253Cstop%2520offset%3D%27100%25%27%2520stop-color%3D%27%23020722%27%2F%253E%253C%2FlinearGradient%253E%253ClinearGradient%2520id%3D%27sun%27%2520x1%3D%270%27%2520y1%3D%270%27%2520x2%3D%270%27%2520y2%3D%271%27%253E%253Cstop%2520offset%3D%270%25%27%2520stop-color%3D%27%23fff5c9%27%2F%253E%253Cstop%2520offset%3D%27100%25%27%2520stop-color%3D%27%23ffb6a0%27%2F%253E%253C%2FlinearGradient%253E%253CclipPath%2520id%3D%27card%27%253E%253Crect%2520x%3D%272%27%2520y%3D%272%27%2520width%3D%27336%27%2520height%3D%27336%27%2520rx%3D%2775%27%2F%253E%253C%2FclipPath%3E%253C%2Fdefs%253E%253Cg%2520clip-path%3D%27url(%2523card)%27%253E%253Crect%2520width%3D%27340%27%2520height%3D%27340%27%2520fill%3D%27url(%2523bg)%27%2F%253E%253Ccircle%2520cx%3D%27170%27%2520cy%3D%27145.5%27%2520r%3D%27117.5%27%2520fill%3D%27none%27%2520stroke%3D%27%2523638cff%27%2520stroke-width%3D%277%27%2F%253E%253Crect%2520x%3D%27166.5%27%2520y%3D%2741%27%2520width%3D%277%27%2520height%3D%2724%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Crect%2520x%3D%2765.5%27%2520y%3D%27142%27%2520width%3D%2724%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Crect%2520x%3D%27250.5%27%2520y%3D%27142%27%2520width%3D%2724%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253Cg%2520transform%3D%27translate(170%2520145.5)%27%253E%253Crect%2520x%3D%270%27%2520y%3D%27-3.5%27%2520width%3D%2783%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2520transform%3D%27rotate(210)%27%2F%253E%253Crect%2520x%3D%270%27%2520y%3D%27-3.5%27%2520width%3D%27100%27%2520height%3D%277%27%2520rx%3D%273.5%27%2520fill%3D%27%2523ffffff%27%2520transform%3D%27rotate(320)%27%2F%253E%253Ccircle%2520cx%3D%270%27%2520cy%3D%270%27%2520r%3D%278.5%27%2520fill%3D%27%2523ffffff%27%2F%253E%253C%2Fg%253E%253Ccircle%2520cx%3D%27170%27%2520cy%3D%27255%27%2520r%3D%2750%27%2520fill%3D%27url(%2523sun)%27%2F%253E%253Cellipse%2520cx%3D%27170%27%2520cy%3D%27292%27%2520rx%3D%27204%27%2520ry%3D%2745%27%2520fill%3D%27%2523080f38%27%2520stroke%3D%27%2523a3c4ff%27%2520stroke-width%3D%273%27%2F%253E%253Crect%2520x%3D%27-34%27%2520y%3D%27292%27%2520width%3D%27408%27%2520height%3D%2760%27%2520fill%3D%27%2523080f38%27%2F%253E%253Ctext%2520x%3D%27170%27%2520y%3D%27303%27%2520text-anchor%3D%27middle%27%2520fill%3D%27%2523ffffff%27%2520font-family%3D%27Arial%2C%20sans-serif%27%2520font-size%3D%2739%27%2520font-weight%3D%27300%27%2520letter-spacing%3D%273%27%253EHorizon%253C%2Ftext%253E%253Crect%2520x%3D%2790%27%2520y%3D%27319%27%2520width%3D%27160%27%2520height%3D%272%27%2520fill%3D%27%25236785ff%27%2F%253E%253C%2Fg%253E%253Crect%2520x%3D%272%27%2520y%3D%272%27%2520width%3D%27336%27%2520height%3D%27336%27%2520rx%3D%2775%27%2520fill%3D%27none%27%2520stroke%3D%27%2523426bff%27%2520stroke-width%3D%274%27%2F%253E%253C%2Fsvg%3E%22%2C%22sizes%22%3A%22any%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D"
   />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,12 +57,21 @@
       margin: 0;
       padding: 0;
       width: 100%;
-      height: 100%;
+      height: 100dvh;
       overflow: hidden;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-a);
       color: var(--text-primary);
       user-select: none;
+    }
+
+    /* Mode plein écran compatible mobile/tablette (y compris iOS où requestFullscreen est bloqué) */
+    body.app-immersed {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+      z-index: 9999;
     }
 
     /* Couche d'arrière-plan ambiante */
@@ -194,6 +204,7 @@
         opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1),
         transform 0.46s cubic-bezier(0.34, 1.35, 0.64, 1);
       will-change: transform, opacity;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
     }
 
     #musicDock.flown-away {
@@ -202,7 +213,7 @@
       pointer-events: none;
     }
 
-    /* Bouton volume avec tiroir au survol / focus */
+    /* Bouton volume avec tiroir au survol / focus / clic */
     #volumeHoverGroup {
       position: relative;
       display: inline-flex;
@@ -252,12 +263,19 @@
       position: relative;
       z-index: 10;
       width: 100%;
-      height: 100vh;
+      height: 100dvh;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 1.5rem;
-      transition: transform 0.62s cubic-bezier(0.34, 1.25, 0.64, 1);
+      padding: 1.25rem;
+      padding-bottom: clamp(8.5rem, 22vh, 11rem);
+      transition: transform 0.62s cubic-bezier(0.34, 1.25, 0.64, 1), padding-bottom 0.45s ease;
+    }
+
+    @media (min-width: 768px) {
+      #mainStage {
+        padding-bottom: 1.5rem;
+      }
     }
 
     #timeDateCluster {
@@ -269,6 +287,10 @@
       transform: translateY(0px) scale(1);
       transition: transform 0.62s cubic-bezier(0.34, 1.25, 0.64, 1);
       will-change: transform;
+    }
+
+    #mainStage.eye-centered {
+      padding-bottom: 1.5rem;
     }
 
     #mainStage.eye-centered #timeDateCluster {
@@ -310,7 +332,6 @@
       overflow: hidden;
     }
 
-    /* Écartement fluide de la forme arrondie lorsque les secondes avancent (reste élargi) */
     .disp-arrondi.seconds-tick-expand {
       padding-left: clamp(2rem, 5.2vw, 4.1rem);
       padding-right: clamp(2rem, 5.2vw, 4.1rem);
@@ -480,7 +501,7 @@
   <div id="topRevealZone" aria-hidden="true"></div>
 
   <!-- Barre supérieure : uniquement "Horizon" à gauche, actions glassmorphism à droite -->
-  <header class="fixed top-0 left-0 right-0 z-30 px-4 sm:px-7 py-4 sm:py-5 flex items-center justify-between pointer-events-none">
+  <header class="fixed top-0 left-0 right-0 z-30 px-4 sm:px-7 py-4 sm:py-5 flex items-center justify-between pointer-events-none" style="padding-top: max(1rem, env(safe-area-inset-top, 1rem));">
     <div class="text-lg sm:text-xl font-semibold tracking-tight pointer-events-auto">
       Horizon
     </div>
@@ -535,7 +556,7 @@
     </div>
   </header>
 
-  <!-- Scène centrale : Date + Horloge (sans bouton Mouvement) -->
+  <!-- Scène centrale : Date + Horloge -->
   <main id="mainStage">
     <div id="timeDateCluster">
       <!-- Date affichée sans aucun point séparateur -->
@@ -550,7 +571,7 @@
       <!-- Horloge principale -->
       <div
         id="clockBox"
-        class="px-6 py-2 text-6xl sm:text-8xl md:text-[7.5rem] lg:text-[9rem] leading-none disp-epure"
+        class="px-6 py-2 text-5xl sm:text-7xl md:text-[7.5rem] lg:text-[9rem] leading-none disp-epure"
         style="text-shadow: 0 14px 40px rgba(0, 0, 0, 0.34);"
       >
         <span id="clockHours" class="inline-block">00</span><span class="mx-0.5 sm:mx-1 opacity-75">:</span><span id="clockMinutes" class="inline-block">00</span><span id="clockSecondsWrap" class="text-2xl sm:text-4xl md:text-5xl align-top ml-2 sm:ml-3 opacity-80"><span id="clockSeconds" class="inline-block">00</span></span>
@@ -559,10 +580,15 @@
   </main>
 
   <!-- Lecteur de musique glassmorphism en bas -->
-  <div id="musicDock" class="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-2rem)] max-w-xl pointer-events-none">
+  <div id="musicDock" class="fixed bottom-3 sm:bottom-6 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-1.5rem)] sm:w-[calc(100%-2rem)] max-w-xl pointer-events-none">
     <div class="glass-panel rounded-3xl p-3 sm:p-3.5 pointer-events-auto space-y-2.5">
       <div class="flex items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
+          <img
+            id="musicArtworkPreview"
+            alt="Pochette"
+            class="w-9 h-9 rounded-xl object-cover border border-white/20 shrink-0 hidden"
+          />
           <button
             id="musicPlayBtn"
             type="button"
@@ -584,7 +610,7 @@
         </div>
 
         <div class="flex items-center gap-1.5 shrink-0">
-          <!-- Bouton volume : au survol, permet de monter/baisser le son -->
+          <!-- Bouton volume : au survol / focus / clic, permet de monter/baisser le son -->
           <div id="volumeHoverGroup">
             <div id="volumePopover" class="glass-panel space-y-1.5">
               <div class="flex justify-between text-[11px] opacity-85">
@@ -645,7 +671,7 @@
       </div>
     </div>
   </div>
-  <audio id="horizonAudio" preload="auto"></audio>
+  <audio id="horizonAudio" preload="auto" playsinline></audio>
 
   <!-- Modale "Style & Galerie" -->
   <div
@@ -730,7 +756,7 @@
         </div>
       </section>
 
-      <!-- Date : Style + Comment ça se passe (paramètres identiques à l'horloge) -->
+      <!-- Date : Style + Comment ça se passe -->
       <section class="space-y-4 pt-2 border-t border-white/10">
         <h3 class="text-xs font-semibold uppercase tracking-wider opacity-75">Date</h3>
         <div class="space-y-2">
@@ -748,7 +774,6 @@
   <script>
     const STORAGE_KEY = 'horizon_preferences_v1';
 
-    // Thèmes visuels disponibles
     const THEMES = [
       {
         id: 'nuit-boreale',
@@ -817,7 +842,6 @@
       }
     ];
 
-    // Fonds prédéfinis légers en SVG pur (sans lien externe)
     const PRESET_WALLPAPERS = [
       {
         id: 'horizon-waves',
@@ -845,7 +869,6 @@
       }
     ];
 
-    // Styles d'affichage partagés pour l'horloge et la date
     const DISPLAY_STYLES = [
       { id: 'epure', label: 'Épuré', className: 'disp-epure' },
       { id: 'monumental', label: 'Monumental', className: 'disp-monumental' },
@@ -853,7 +876,6 @@
       { id: 'mono', label: 'Mono', className: 'disp-mono' }
     ];
 
-    // Styles de transition ("Comment ça se passe") partagés pour l'horloge et la date
     const MOTION_STYLES = [
       { id: 'fluide', label: 'Fluide', className: 'motion-fluide' },
       { id: 'glissement', label: 'Glissement', className: 'motion-glissement' },
@@ -861,7 +883,6 @@
       { id: 'rebonds', label: 'Rebonds', className: 'motion-rebonds' }
     ];
 
-    // État par défaut de l'application
     const DEFAULT_STATE = {
       themeId: 'nuit-boreale',
       wallpaperUrl: '',
@@ -873,8 +894,10 @@
       dateStyle: 'epure',
       dateMotion: 'fluide',
       eyeHidden: false,
+      immersedFullscreen: false,
       musicUrl: '',
       musicTitle: 'Lecteur audio direct',
+      musicSourceType: 'none',
       musicVolume: 80,
       musicShouldPlay: false
     };
@@ -883,9 +906,8 @@
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (!raw) return { ...DEFAULT_STATE };
-        const parsed = JSON.parse(raw);
-        return { ...DEFAULT_STATE, ...parsed };
-      } catch (err) {
+        return { ...DEFAULT_STATE, ...JSON.parse(raw) };
+      } catch (_) {
         return { ...DEFAULT_STATE };
       }
     }
@@ -893,26 +915,17 @@
     function saveState() {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (err) {
+      } catch (_) {
         try {
-          const fallbackState = { ...state, wallpaperUrl: '' };
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(fallbackState));
-        } catch (_) {}
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({ ...state, wallpaperUrl: '' }));
+        } catch (__) {}
       }
     }
 
     const state = loadSavedState();
-
-    const lastShown = {
-      hours: null,
-      minutes: null,
-      seconds: null,
-      date: null
-    };
-
+    const lastShown = { hours: null, minutes: null, seconds: null, date: null };
     let hidePeekTimer = null;
 
-    // Éléments du DOM
     const dom = {
       wallpaperImg: document.getElementById('wallpaperImg'),
       wallpaperAmbientFill: document.getElementById('wallpaperAmbientFill'),
@@ -920,6 +933,7 @@
       topRightActions: document.getElementById('topRightActions'),
       musicDock: document.getElementById('musicDock'),
       audio: document.getElementById('horizonAudio'),
+      musicArtworkPreview: document.getElementById('musicArtworkPreview'),
       musicPlayBtn: document.getElementById('musicPlayBtn'),
       musicPlayIcon: document.getElementById('musicPlayIcon'),
       musicPauseIcon: document.getElementById('musicPauseIcon'),
@@ -967,7 +981,65 @@
       dateMotionGroup: document.getElementById('dateMotionGroup')
     };
 
-    // Lecteur audio direct (sans pub) + volume au survol + reprise à la réouverture
+    // Génère une pochette PNG propre pour l'écran verrouillé et les contrôles système
+    function buildCoverArtworkDataUrl() {
+      const theme = THEMES.find((t) => t.id === state.themeId) || THEMES[0];
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+        <defs>
+          <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="${theme.bgA}"/>
+            <stop offset="100%" stop-color="${theme.bgB}"/>
+          </linearGradient>
+        </defs>
+        <rect width="512" height="512" rx="64" fill="url(#cbg)"/>
+        <circle cx="256" cy="236" r="145" fill="none" stroke="${theme.accent}" stroke-width="6" opacity="0.75"/>
+        <circle cx="256" cy="236" r="88" fill="${theme.accent}" opacity="0.2"/>
+        <text x="256" y="425" text-anchor="middle" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="600">Horizon</text>
+      </svg>`;
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    function updateMediaSession() {
+      const title = state.musicTitle || 'Lecteur audio direct';
+      const artworkUrl = state.wallpaperUrl || buildCoverArtworkDataUrl();
+
+      if (state.musicTitle && state.musicSourceType !== 'none') {
+        dom.musicArtworkPreview.src = artworkUrl;
+        dom.musicArtworkPreview.classList.remove('hidden');
+      } else {
+        dom.musicArtworkPreview.classList.add('hidden');
+      }
+
+      if ('mediaSession' in navigator) {
+        try {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title,
+            artist: 'Horizon',
+            album: 'Lecture directe sans pub',
+            artwork: [
+              { src: artworkUrl, sizes: '512x512', type: 'image/svg+xml' }
+            ]
+          });
+          navigator.mediaSession.playbackState = dom.audio.paused ? 'paused' : 'playing';
+          navigator.mediaSession.setActionHandler('play', async () => {
+            state.musicShouldPlay = true;
+            saveState();
+            await dom.audio.play().catch(() => {});
+          });
+          navigator.mediaSession.setActionHandler('pause', () => {
+            state.musicShouldPlay = false;
+            saveState();
+            dom.audio.pause();
+          });
+          navigator.mediaSession.setActionHandler('seekto', (details) => {
+            if (typeof details.seekTime === 'number' && Number.isFinite(details.seekTime)) {
+              dom.audio.currentTime = details.seekTime;
+            }
+          });
+        } catch (_) {}
+      }
+    }
+
     function formatSeconds(sec) {
       if (!Number.isFinite(sec) || sec < 0) return '0:00';
       const mins = Math.floor(sec / 60);
@@ -991,6 +1063,7 @@
       const playing = !dom.audio.paused;
       dom.musicPlayIcon.classList.toggle('hidden', playing);
       dom.musicPauseIcon.classList.toggle('hidden', !playing);
+      updateMediaSession();
     }
 
     function deriveTitleFromUrl(rawUrl) {
@@ -1009,17 +1082,19 @@
 
       const isProtectedPlatform = /(youtube\.com|youtu\.be|spotify\.com|soundcloud\.com|deezer\.com|music\.apple\.com)/i.test(cleanUrl);
       if (isProtectedPlatform) {
-        dom.musicStatus.textContent = 'Lien de plateforme protégée : utilisez un lien audio direct (.mp3, .ogg, .wav, .m4a) ou un fichier';
+        dom.musicStatus.textContent = 'Lien protégé : utilisez un lien audio direct (.mp3, .ogg, .wav, .m4a) ou un fichier';
         return;
       }
 
       state.musicUrl = cleanUrl;
       state.musicTitle = customTitle || deriveTitleFromUrl(cleanUrl);
+      state.musicSourceType = 'url';
       state.musicShouldPlay = Boolean(autoPlay);
       dom.musicTitle.textContent = state.musicTitle;
       dom.musicUrlInput.value = cleanUrl;
       dom.musicStatus.textContent = 'Chargement de la piste...';
       saveState();
+      updateMediaSession();
 
       dom.audio.src = cleanUrl;
       dom.audio.volume = state.musicVolume / 100;
@@ -1029,8 +1104,8 @@
         try {
           await dom.audio.play();
           dom.musicStatus.textContent = 'Lecture directe sans pub';
-        } catch (err) {
-          dom.musicStatus.textContent = 'Prêt : cliquez ou touchez l’écran pour lancer la musique';
+        } catch (_) {
+          dom.musicStatus.textContent = 'Touchez ou cliquez pour lancer la musique';
         }
       }
       syncPlayIcon();
@@ -1066,10 +1141,13 @@
       const objectUrl = URL.createObjectURL(file);
       const cleanName = file.name.replace(/\.[^/.]+$/, '').replace(/[_-]+/g, ' ').trim() || file.name;
       state.musicTitle = cleanName;
+      state.musicSourceType = 'file';
       state.musicShouldPlay = true;
       dom.musicTitle.textContent = cleanName;
       dom.musicStatus.textContent = 'Fichier local (sans pub)';
       saveState();
+      updateMediaSession();
+
       dom.audio.src = objectUrl;
       dom.audio.volume = state.musicVolume / 100;
       dom.audio.play().catch(() => {});
@@ -1079,6 +1157,11 @@
     dom.musicPlayBtn.addEventListener('click', async () => {
       if (!dom.audio.src && state.musicUrl) {
         await loadAndPlayAudioUrl(state.musicUrl, state.musicTitle, true);
+        return;
+      }
+      if (!dom.audio.src && state.musicSourceType === 'file') {
+        dom.musicStatus.textContent = 'Re-sélectionnez votre fichier audio pour reprendre';
+        dom.musicFileUpload.click();
         return;
       }
       if (!dom.audio.src) {
@@ -1131,7 +1214,6 @@
       }
     });
 
-    // Applique un thème sur les variables CSS
     function applyTheme(themeId) {
       const theme = THEMES.find((t) => t.id === themeId) || THEMES[0];
       state.themeId = theme.id;
@@ -1148,10 +1230,10 @@
       root.setProperty('--accent', theme.accent);
 
       saveState();
+      updateMediaSession();
       renderModalUI();
     }
 
-    // Applique l'image de fond, la luminosité et le flou
     function applyWallpaper() {
       const root = document.documentElement.style;
       root.setProperty('--wallpaper-brightness', (state.brightness / 100).toFixed(2));
@@ -1174,9 +1256,9 @@
         dom.wallpaperAmbientFill.classList.remove('visible');
       }
       saveState();
+      updateMediaSession();
     }
 
-    // Applique le style d'affichage à un conteneur (horloge ou date)
     function applyDisplayStyle(containerEl, styleId) {
       DISPLAY_STYLES.forEach((s) => containerEl.classList.remove(s.className));
       const chosen = DISPLAY_STYLES.find((s) => s.id === styleId) || DISPLAY_STYLES[0];
@@ -1188,13 +1270,11 @@
       }
     }
 
-    // Fait s'écarter et rester élargie la bulle arrondie de l'horloge dès qu'une seconde arrive
     function expandRoundedClockOnSecond() {
       if (state.clockStyle !== 'arrondi') return;
       dom.clockBox.classList.add('seconds-tick-expand');
     }
 
-    // Joue l'animation de transition ("Comment ça se passe") sur un élément texte
     function playMotion(targetEl, motionId) {
       const chosen = MOTION_STYLES.find((m) => m.id === motionId) || MOTION_STYLES[0];
       MOTION_STYLES.forEach((m) => targetEl.classList.remove(m.className));
@@ -1202,7 +1282,6 @@
       targetEl.classList.add(chosen.className);
     }
 
-    // Met à jour l'heure et la date en direct
     function tickClock() {
       const now = new Date();
       const hours = String(now.getHours()).padStart(2, '0');
@@ -1246,7 +1325,6 @@
       applyDisplayStyle(dom.dateBox, state.dateStyle);
     }
 
-    // Comportement du bouton œil : les boutons d'action et le lecteur s'envolent et l'horloge + date se recentrent
     function setEyeMode(hidden) {
       state.eyeHidden = Boolean(hidden);
 
@@ -1266,7 +1344,6 @@
       saveState();
     }
 
-    // Révèle brièvement les boutons du haut lorsque le pointeur entre dans la zone supérieure
     function revealTopBarTemporarily() {
       if (!state.eyeHidden) return;
       dom.topRightActions.classList.add('peek-revealed');
@@ -1278,26 +1355,52 @@
       }, 1800);
     }
 
-    // Plein écran réel via Fullscreen API
-    async function toggleFullscreen() {
-      try {
-        if (!document.fullscreenElement) {
-          await document.documentElement.requestFullscreen();
-        } else {
-          await document.exitFullscreen();
-        }
-      } catch (err) {
-        console.warn('Plein écran non pris en charge :', err);
-      }
-    }
-
+    // Plein écran réel (PC / Android / tablettes compatibles) + mode immersif de secours (iPhone / iPad)
     function syncFullscreenIcon() {
-      const active = Boolean(document.fullscreenElement);
+      const nativeFs = Boolean(
+        document.fullscreenElement ||
+        document.webkitFullscreenElement
+      );
+      const active = nativeFs || Boolean(state.immersedFullscreen);
       dom.fsOpenIcon.classList.toggle('hidden', active);
       dom.fsCloseIcon.classList.toggle('hidden', !active);
+      dom.fullscreenBtn.classList.toggle('active', active);
+      document.body.classList.toggle('app-immersed', Boolean(state.immersedFullscreen));
     }
 
-    // Ouverture et fermeture de la modale Style & Galerie
+    async function toggleFullscreen() {
+      const nativeFs = Boolean(document.fullscreenElement || document.webkitFullscreenElement);
+      if (nativeFs || state.immersedFullscreen) {
+        state.immersedFullscreen = false;
+        saveState();
+        try {
+          if (document.fullscreenElement) {
+            await document.exitFullscreen();
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          }
+        } catch (_) {}
+        syncFullscreenIcon();
+        return;
+      }
+
+      state.immersedFullscreen = true;
+      saveState();
+      syncFullscreenIcon();
+
+      try {
+        const el = document.documentElement;
+        if (el.requestFullscreen) {
+          await el.requestFullscreen();
+        } else if (el.webkitRequestFullscreen) {
+          el.webkitRequestFullscreen();
+        }
+      } catch (_) {
+        // Sur iPhone / certains navigateurs mobiles, le mode immersif reste actif
+      }
+      syncFullscreenIcon();
+    }
+
     function openModal() {
       renderModalUI();
       dom.styleModal.classList.add('open');
@@ -1307,7 +1410,6 @@
       dom.styleModal.classList.remove('open');
     }
 
-    // Génère les boutons interactifs dans la modale
     function renderModalUI() {
       dom.themeList.innerHTML = THEMES.map((t) => {
         const isSelected = state.themeId === t.id ? 'active' : '';
@@ -1448,7 +1550,6 @@
       });
     }
 
-    // Événements de la modale Style & Galerie
     dom.openModalBtn.addEventListener('click', openModal);
     dom.closeModalBtn.addEventListener('click', closeModal);
     dom.styleModal.addEventListener('click', (e) => {
@@ -1457,9 +1558,21 @@
       }
     });
 
-    // Plein écran et bouton œil
     dom.fullscreenBtn.addEventListener('click', toggleFullscreen);
-    document.addEventListener('fullscreenchange', syncFullscreenIcon);
+    document.addEventListener('fullscreenchange', () => {
+      if (!document.fullscreenElement) {
+        state.immersedFullscreen = false;
+        saveState();
+      }
+      syncFullscreenIcon();
+    });
+    document.addEventListener('webkitfullscreenchange', () => {
+      if (!document.webkitFullscreenElement) {
+        state.immersedFullscreen = false;
+        saveState();
+      }
+      syncFullscreenIcon();
+    });
 
     dom.eyeBtn.addEventListener('click', () => {
       setEyeMode(!state.eyeHidden);
@@ -1479,7 +1592,6 @@
       }
     });
 
-    // Raccourcis clavier (F pour plein écran, Échap pour fermer la modale)
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && dom.styleModal.classList.contains('open')) {
         closeModal();
@@ -1491,7 +1603,6 @@
       }
     });
 
-    // Import photo depuis la galerie avec cadrage automatique sur tout l'écran
     dom.galleryUpload.addEventListener('change', (e) => {
       const file = e.target.files && e.target.files[0];
       if (!file) return;
@@ -1523,7 +1634,7 @@
               state.presetId = '';
               state.wallpaperUrl = rawDataUrl;
             }
-          } catch (err) {
+          } catch (_) {
             state.presetId = '';
             state.wallpaperUrl = rawDataUrl;
           }
@@ -1541,7 +1652,6 @@
       reader.readAsDataURL(file);
     });
 
-    // Retour au dégradé du thème
     dom.clearWallpaperBtn.addEventListener('click', () => {
       state.presetId = '';
       state.wallpaperUrl = '';
@@ -1562,25 +1672,27 @@
       applyWallpaper();
     });
 
-    // Sauvegarde supplémentaire avant la fermeture de l'onglet
     window.addEventListener('beforeunload', saveState);
 
-    // Restauration immédiate au démarrage
+    // Restauration immédiate au démarrage + reprise automatique de la musique
     applyTheme(state.themeId);
     applyWallpaper();
     setEyeMode(state.eyeHidden);
+    syncFullscreenIcon();
     applyVolumeState(state.musicVolume);
-    if (state.musicUrl) {
-      dom.musicTitle.textContent = state.musicTitle || deriveTitleFromUrl(state.musicUrl);
-      dom.musicUrlInput.value = state.musicUrl;
-      dom.audio.src = state.musicUrl;
-      dom.audio.load();
-      if (state.musicShouldPlay) {
+
+    function attemptAutoResumeMusic() {
+      if (!state.musicShouldPlay) return;
+      if (state.musicSourceType === 'url' && state.musicUrl) {
+        if (!dom.audio.src) {
+          dom.audio.src = state.musicUrl;
+          dom.audio.load();
+        }
         dom.audio.play().then(() => {
           dom.musicStatus.textContent = 'Lecture directe sans pub';
           syncPlayIcon();
         }).catch(() => {
-          dom.musicStatus.textContent = 'Cliquez ou touchez pour reprendre la lecture';
+          dom.musicStatus.textContent = 'Touchez ou cliquez pour lancer la musique';
           const resumeOnInteract = () => {
             dom.audio.play().then(() => {
               dom.musicStatus.textContent = 'Lecture directe sans pub';
@@ -1592,10 +1704,20 @@
           window.addEventListener('pointerdown', resumeOnInteract, { once: true });
           window.addEventListener('keydown', resumeOnInteract, { once: true });
         });
-      } else {
-        dom.musicStatus.textContent = 'Prêt à la lecture';
+      } else if (state.musicSourceType === 'file' && state.musicTitle) {
+        dom.musicStatus.textContent = 'Re-sélectionnez le fichier audio pour reprise auto';
       }
     }
+
+    if (state.musicTitle && state.musicSourceType !== 'none') {
+      dom.musicTitle.textContent = state.musicTitle;
+    }
+    if (state.musicUrl) {
+      dom.musicUrlInput.value = state.musicUrl;
+    }
+    updateMediaSession();
+    attemptAutoResumeMusic();
+
     renderModalUI();
     tickClock();
     setInterval(tickClock, 250);
